@@ -83,7 +83,9 @@ h2::before { content: "§ "; color: var(--red); font-weight: 400; }
 }
 .controls button:hover:not(:disabled) { background: var(--red); transform: scale(1.08); }
 .controls button:disabled { opacity: .3; cursor: default; }
-.count { min-width: 44px; text-align: center; }
+.dots { display: flex; gap: 6px; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); transition: background .2s; }
+.dots i.on { background: var(--blue); }
 
 /* ---------- Carousel of page-like cards ---------- */
 .carousel {
