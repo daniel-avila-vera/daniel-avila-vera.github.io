@@ -10,29 +10,36 @@
   <meta property="og:image" content="assets/img/projects/nigeria-villages.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
 
-<header>
-  <img class="photo" src="assets/img/profile.jpg" alt="Daniel Ávila Vera" width="112" height="112">
-  <div>
-    <h1>Daniel Ávila Vera</h1>
-    <p class="sub">Research Assistant, Harris School of Public Policy, University of Chicago</p>
-    <nav>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="mailto:davera.017@gmail.com">Email</a>
-    </nav>
-  </div>
-</header>
+<aside class="sidebar">
+  <a href="#top" class="me">
+    <img class="photo" src="assets/img/profile.jpg" alt="Daniel Ávila Vera" width="120" height="120">
+    <span class="name">Daniel Ávila Vera</span>
+  </a>
+  <p class="sub">Research Assistant<br>Harris School of Public Policy<br>University of Chicago</p>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+  </nav>
+  <p class="links">
+    <a href="mailto:davera.017@gmail.com">Email</a>
+    <a href="https://github.com/davera-017">GitHub</a>
+    <a href="https://www.linkedin.com/in/avila-vera/">LinkedIn</a>
+  </p>
+</aside>
 
-<main>
+<main id="top">
   <section id="about">
+    <h2>About</h2>
     <p>
       I am a Research Assistant at the Harris School of Public Policy at the University of Chicago, where I am also an MA
       candidate in Public Policy (Certificate in Research Methods). I work with
@@ -49,128 +56,158 @@
   </section>
 
   <section id="research">
-    <h2>Research</h2>
-
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/inquisition-map.jpg"><img src="assets/img/projects/inquisition-map.jpg" alt="Map of Inquisition cases by municipality in Mexico" loading="lazy"></a>
-      <div>
-        <h3>Denunciation Networks: The Inquisition in Colonial Mexico and Contemporary Trust</h3>
-        <p class="who">With S. Acharya. Work in progress.</p>
-        <p>
-          This project studies whether the denunciation networks of the Mexican Inquisition (1571–1820) left a lasting legacy
-          of low trust. I reconstruct denouncer–denounced pairs from the Inquisition records of the Archivo General de la Nación
-          and link parish-level networks to present-day measures of trust. The legal exemption of indigenous people from the
-          Inquisition provides a placebo test.
-        </p>
+    <div class="section-head">
+      <h2>Research</h2>
+      <div class="controls" hidden>
+        <button class="prev" type="button" aria-label="Previous">&larr;</button>
+        <span class="count">1 / 4</span>
+        <button class="next" type="button" aria-label="Next">&rarr;</button>
       </div>
-    </article>
+    </div>
+    <div class="carousel" tabindex="0" aria-label="Research">
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/inquisition-map.jpg"><img src="assets/img/projects/inquisition-map.jpg" alt="Map of Inquisition cases by municipality in Mexico" loading="lazy"></a>
+          <div>
+            <h3>Denunciation Networks: The Inquisition in Colonial Mexico and Contemporary Trust</h3>
+            <p class="who">With S. Acharya. Work in progress.</p>
+            <p>
+              This project studies whether the denunciation networks of the Mexican Inquisition (1571–1820) left a lasting legacy
+              of low trust. I reconstruct denouncer–denounced pairs from the Inquisition records of the Archivo General de la Nación
+              and link parish-level networks to present-day measures of trust. The legal exemption of indigenous people from the
+              Inquisition provides a placebo test.
+            </p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/cook-stretch.png"><img src="assets/img/projects/cook-stretch.png" alt="Stretching assessments and the trade-off between error and regressivity" loading="lazy"></a>
-      <div>
-        <h3>Mechanical Fairness in Property Tax Assessment: Evidence from Model Benchmarking and an Algorithmic Reform in Cook County</h3>
-        <p class="who">With C. Berry and E. Smith. Mansueto Institute. Work in progress.</p>
-        <p>
-          Standard measures of vertical equity in property assessment can be improved by mechanically stretching assessed values,
-          without any gain in valuation accuracy. Using roughly 900,000 sales in Cook County (2005–2025), we derive an exact
-          identity and an accuracy–equity frontier that separate genuine improvements from stretching, and show that the 2021
-          reform consisted mostly of stretching. A related model for Tulsa County was developed with the county government.
-        </p>
-        <p class="small"><a href="https://github.com/davera-017/ccao-model-assesment">Code (Cook County)</a> · <a href="https://github.com/mansueto-institute/tulsa_assessment_model">Code (Tulsa)</a></p>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/cook-stretch.png"><img src="assets/img/projects/cook-stretch.png" alt="Stretching assessments and the trade-off between error and regressivity" loading="lazy"></a>
+          <div>
+            <h3>Mechanical Fairness in Property Tax Assessment: Evidence from Model Benchmarking and an Algorithmic Reform in Cook County</h3>
+            <p class="who">With C. Berry and E. Smith. Mansueto Institute. Work in progress.</p>
+            <p>
+              Standard measures of vertical equity in property assessment can be improved by mechanically stretching assessed values,
+              without any gain in valuation accuracy. Using roughly 900,000 sales in Cook County (2005–2025), we derive an exact
+              identity and an accuracy–equity frontier that separate genuine improvements from stretching, and show that the 2021
+              reform consisted mostly of stretching. A related model for Tulsa County was developed with the county government.
+            </p>
+            <p class="small"><a href="https://github.com/davera-017/ccao-model-assesment">Code (Cook County)</a> · <a href="https://github.com/mansueto-institute/tulsa_assessment_model">Code (Tulsa)</a></p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/nigeria-villages.png"><img src="assets/img/projects/nigeria-villages.png" alt="Villages in the intelligence reports by language group" loading="lazy"></a>
-      <div>
-        <h3>Precolonial Institutions in the Nigerian Intelligence Reports</h3>
-        <p class="who">Research Assistant to Prof. James Robinson.</p>
-        <p>
-          British colonial officers in the 1930s produced detailed reports on the political organization of communities in
-          southern Nigeria. We assembled a database of 402 such reports and coded them with large language models, validated
-          against manual coding. The resulting data cover 5,605 villages and 717 self-governing units, recording how leaders were
-          selected, the extent of their authority, and their relation to higher authorities.
-        </p>
-        <details>
-          <summary>Interactive map</summary>
-          <iframe src="maps/nigeria-institutions.html" title="Interactive map of precolonial institutions in southern Nigeria" loading="lazy"></iframe>
-          <p class="small"><a href="maps/nigeria-institutions.html">Open in a new page</a></p>
-        </details>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/nigeria-villages.png"><img src="assets/img/projects/nigeria-villages.png" alt="Villages in the intelligence reports by language group" loading="lazy"></a>
+          <div>
+            <h3>Precolonial Institutions in the Nigerian Intelligence Reports</h3>
+            <p class="who">Research Assistant to Prof. James Robinson.</p>
+            <p>
+              British colonial officers in the 1930s produced detailed reports on the political organization of communities in
+              southern Nigeria. We assembled a database of 402 such reports and coded them with large language models, validated
+              against manual coding. The resulting data cover 5,605 villages and 717 self-governing units, recording how leaders were
+              selected, the extent of their authority, and their relation to higher authorities.
+            </p>
+            <details>
+              <summary>Interactive map</summary>
+              <iframe src="maps/nigeria-institutions.html" title="Interactive map of precolonial institutions in southern Nigeria" loading="lazy"></iframe>
+              <p class="small"><a href="maps/nigeria-institutions.html">Open in a new page</a></p>
+            </details>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/dropout-comunas.png"><img src="assets/img/projects/dropout-comunas.png" alt="Sample size and dropout rate by comuna in Medellín" loading="lazy"></a>
-      <div>
-        <h3>Predicting School Dropout in Medellín</h3>
-        <p class="who">Research Assistant to Prof. Christopher Blattman.</p>
-        <p>
-          An early-warning model to target a school-retention program for 23,000 students in Medellín, using administrative
-          enrollment records. Models are evaluated by the share of dropouts reached at a fixed program capacity: flagging the top
-          20% of students reaches about half of all dropouts (AUC 0.79).
-        </p>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/dropout-comunas.png"><img src="assets/img/projects/dropout-comunas.png" alt="Sample size and dropout rate by comuna in Medellín" loading="lazy"></a>
+          <div>
+            <h3>Predicting School Dropout in Medellín</h3>
+            <p class="who">Research Assistant to Prof. Christopher Blattman.</p>
+            <p>
+              An early-warning model to target a school-retention program for 23,000 students in Medellín, using administrative
+              enrollment records. Models are evaluated by the share of dropouts reached at a fixed program capacity: flagging the top
+              20% of students reaches about half of all dropouts (AUC 0.79).
+            </p>
+          </div>
+        </article>
+    </div>
   </section>
 
   <section id="projects">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/boston-detections.jpg">
-        <video src="assets/img/projects/boston-detections.mp4" poster="assets/img/projects/boston-detections.jpg" autoplay muted loop playsinline aria-label="Traffic camera footage with detected vehicles and pedestrians outlined"></video>
-      </a>
-      <div>
-        <h3>Traffic Safety Analytics from Existing Intersection Cameras</h3>
-        <p class="who">Data Science for Social Good Fellowship, with the City of Boston. Summer 2026.</p>
-        <p>
-          A pipeline that extracts vehicle and pedestrian movements from Boston's low-resolution traffic cameras using object
-          detection, multi-object tracking and scene segmentation, together with a prioritization of intersections based on
-          crash, school and signal data.
-        </p>
-        <p class="small"><a href="https://github.com/dssg/boston_traffic">Code</a></p>
+    <div class="section-head">
+      <h2>Projects</h2>
+      <div class="controls" hidden>
+        <button class="prev" type="button" aria-label="Previous">&larr;</button>
+        <span class="count">1 / 5</span>
+        <button class="next" type="button" aria-label="Next">&rarr;</button>
       </div>
-    </article>
+    </div>
+    <div class="carousel" tabindex="0" aria-label="Projects">
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/boston-detections.jpg">
+            <video src="assets/img/projects/boston-detections.mp4" poster="assets/img/projects/boston-detections.jpg" autoplay muted loop playsinline aria-label="Traffic camera footage with detected vehicles and pedestrians outlined"></video>
+          </a>
+          <div>
+            <h3>Traffic Safety Analytics from Existing Intersection Cameras</h3>
+            <p class="who">Data Science for Social Good Fellowship, with the City of Boston. Summer 2026.</p>
+            <p>
+              A pipeline that extracts vehicle and pedestrian movements from Boston's low-resolution traffic cameras using object
+              detection, multi-object tracking and scene segmentation, together with a prioritization of intersections based on
+              crash, school and signal data.
+            </p>
+            <p class="small"><a href="https://github.com/dssg/boston_traffic">Code</a></p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/jyp-commanders.png"><img src="assets/img/projects/jyp-commanders.png" alt="Documents by source, and commanders classified by background" loading="lazy"></a>
-      <div>
-        <h3>Justicia y Paz: Hearing Transcription and Commander Backgrounds</h3>
-        <p class="who">Research Assistant to Prof. James Robinson.</p>
-        <p>
-          Collection and systematization of the records of Colombia's Justicia y Paz process. Includes a pipeline that transcribes
-          judicial hearings and identifies speaker roles (judge, prosecutor, defense, witness), and a retrieval-based pipeline over
-          6,428 documents that classifies the social origins of 165 AUC commanders.
-        </p>
-        <p class="small"><a href="https://github.com/davera-017/paracos">Code (transcription)</a> · <a href="https://github.com/davera-017/analysis-commandantes">Code (commanders)</a></p>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/bible-timeline.png"><img src="assets/img/projects/bible-timeline.png" alt="Tax salience along the narrative of the Bible, from Genesis to Acts, under eighteen AI codings and a word list" loading="lazy"></a>
+          <div>
+            <h3>Eighteen Ways of Reading the Bible</h3>
+            <p class="who">A field test of AI qualitative tagging. Chris Blattman's research blog, 2026.</p>
+            <p>
+              Language models increasingly do the coding before the regression. I coded the chapters of the Bible eighteen ways
+              (three models, three prompts, English and Spanish) to see how much those choices move an estimate. The figure follows
+              talk about taxes along the narrative, from Genesis to Acts: the codings agree on the broad shape, but three defensible
+              pipelines give three different answers on whether tax talk rises after the Nativity.
+            </p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/rag-sketch.png"><img src="assets/img/projects/rag-sketch.png" alt="Diagram of the retrieval pipeline over interview transcripts" loading="lazy"></a>
-      <div>
-        <h3>Retrieval System for Interviews on Criminal Governance</h3>
-        <p class="who">Research Assistant to Prof. Christopher Blattman.</p>
-        <p>
-          A retrieval-augmented question-answering system over 414 fieldwork interviews from Medellín and court records from
-          Chicago. Queries can be made in English or Spanish, and answers cite the interviews they are drawn from.
-        </p>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/jyp-commanders.png"><img src="assets/img/projects/jyp-commanders.png" alt="Documents by source, and commanders classified by background" loading="lazy"></a>
+          <div>
+            <h3>Justicia y Paz: Hearing Transcription and Commander Backgrounds</h3>
+            <p class="who">Research Assistant to Prof. James Robinson.</p>
+            <p>
+              Collection and systematization of the records of Colombia's Justicia y Paz process. Includes a pipeline that transcribes
+              judicial hearings and identifies speaker roles (judge, prosecutor, defense, witness), and a retrieval-based pipeline over
+              6,428 documents that classifies the social origins of 165 AUC commanders.
+            </p>
+            <p class="small"><a href="https://github.com/davera-017/paracos">Code (transcription)</a> · <a href="https://github.com/davera-017/analysis-commandantes">Code (commanders)</a></p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="thumb" href="assets/img/projects/nigeria-collections.png"><img src="assets/img/projects/nigeria-collections.png" alt="Hours of Igbo audio by collection" loading="lazy"></a>
-      <div>
-        <h3>Speech Recognition for an Igbo Ethnographic Archive</h3>
-        <p class="who">Research Assistant to Prof. James Robinson.</p>
-        <p>
-          Preprocessing and transcription pipeline for about 2,900 hours of recordings from the University of Nigeria's Igbo
-          salvage ethnography project (folktales, proverbs, ethnomedicine, ceremonies), using voice activity detection and Igbo
-          speech recognition models.
-        </p>
-        <p class="small"><a href="https://github.com/davera-017/igbo-project">Code</a></p>
-      </div>
-    </article>
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/rag-sketch.png"><img src="assets/img/projects/rag-sketch.png" alt="Diagram of the retrieval pipeline over interview transcripts" loading="lazy"></a>
+          <div>
+            <h3>Retrieval System for Interviews on Criminal Governance</h3>
+            <p class="who">Research Assistant to Prof. Christopher Blattman.</p>
+            <p>
+              A retrieval-augmented question-answering system over 414 fieldwork interviews from Medellín and court records from
+              Chicago. Queries can be made in English or Spanish, and answers cite the interviews they are drawn from.
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/nigeria-collections.png"><img src="assets/img/projects/nigeria-collections.png" alt="Hours of Igbo audio by collection" loading="lazy"></a>
+          <div>
+            <h3>Speech Recognition for an Igbo Ethnographic Archive</h3>
+            <p class="who">Research Assistant to Prof. James Robinson.</p>
+            <p>
+              Preprocessing and transcription pipeline for about 2,900 hours of recordings from the University of Nigeria's Igbo
+              salvage ethnography project (folktales, proverbs, ethnomedicine, ceremonies), using voice activity detection and Igbo
+              speech recognition models.
+            </p>
+            <p class="small"><a href="https://github.com/davera-017/igbo-project">Code</a></p>
+          </div>
+        </article>
+    </div>
   </section>
 
   <section id="publications">
@@ -207,11 +244,11 @@
       <li><span><b>BA in Philosophy</b>, Universidad de los Andes</span><span class="when">2022</span></li>
     </ul>
   </section>
+  <footer>
+    <a href="mailto:davera.017@gmail.com">davera.017@gmail.com</a> · <a href="https://github.com/davera-017">GitHub</a> · <a href="https://www.linkedin.com/in/avila-vera/">LinkedIn</a>
+  </footer>
 </main>
 
-<footer>
-  <a href="mailto:davera.017@gmail.com">davera.017@gmail.com</a> · <a href="https://github.com/davera-017">GitHub</a> · <a href="https://www.linkedin.com/in/avila-vera/">LinkedIn</a>
-</footer>
 
 </body>
 </html>
