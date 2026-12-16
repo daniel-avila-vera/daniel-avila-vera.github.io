@@ -1,5 +1,5 @@
 (() => {
-// Carousels: arrows, "n / total" counter, dim the cards that are not in view.
+// Carousels: arrows and a "1–3 / 5" counter; hidden when every card fits.
 document.querySelectorAll("section").forEach((section) => {
   const track = section.querySelector(".carousel");
   const controls = section.querySelector(".controls");
@@ -21,12 +21,21 @@ document.querySelectorAll("section").forEach((section) => {
     return best;
   };
 
+  // How many cards fit side by side (3 on wide screens, 2 on medium, 1 on phones).
+  const visible = () => {
+    const w = cards[0].getBoundingClientRect().width + 18;
+    return Math.max(1, Math.floor((track.clientWidth + 18) / w));
+  };
+  const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 8;
+
   const update = () => {
-    const i = current();
-    count.textContent = `${i + 1} / ${cards.length}`;
-    prev.disabled = i === 0;
-    next.disabled = i === cards.length - 1;
-    cards.forEach((c, j) => c.classList.toggle("dim", j !== i));
+    const i = current(), v = visible(), end = atEnd();
+    const first = end ? cards.length - v + 1 : i + 1;
+    const last = Math.min(cards.length, first + v - 1);
+    controls.hidden = v >= cards.length;
+    count.textContent = first === last ? `${first} / ${cards.length}` : `${first}–${last} / ${cards.length}`;
+    prev.disabled = track.scrollLeft <= 4;
+    next.disabled = end;
   };
 
   const go = (i) => {
@@ -40,9 +49,6 @@ document.querySelectorAll("section").forEach((section) => {
     if (e.key === "ArrowRight") { e.preventDefault(); go(current() + 1); }
     if (e.key === "ArrowLeft") { e.preventDefault(); go(current() - 1); }
   });
-  cards.forEach((c, i) => c.addEventListener("click", (e) => {
-    if (c.classList.contains("dim") && !e.target.closest("a, summary, video")) go(i);
-  }));
 
   let t;
   track.addEventListener("scroll", () => { clearTimeout(t); t = setTimeout(update, 60); }, { passive: true });
