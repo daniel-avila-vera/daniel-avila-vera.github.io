@@ -1,17 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daniel Ávila Vera</title>
-  <style>
-    body { font-family: Georgia, serif; max-width: 640px; margin: 15vh auto; padding: 0 24px; color: #222; }
-    h1 { font-weight: normal; margin-bottom: 4px; }
-    p { color: #666; }
-  </style>
-</head>
-<body>
-  <h1>Daniel Ávila Vera</h1>
-  <p>Portfolio coming soon.</p>
-</body>
-</html>
+# daniel-avila-vera.github.io
+
+Personal portfolio of Daniel Ávila Vera, served with GitHub Pages.
+
+Plain HTML/CSS/JS, with no build step:
+
+- `index.html`: the whole site
+- `assets/css/style.css`: styles (light and dark mode)
+- `assets/js/main.js`: project filters, sticky nav, scroll reveals
+- `assets/img/`: profile photo (`profile.jpg`, pending) and project figures
+
+To preview locally:
+
+```bash
+python3 -m http.server 8000
+```

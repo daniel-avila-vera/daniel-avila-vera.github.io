@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Ávila Vera — Research &amp; Machine Learning</title>
+  <meta name="description" content="Daniel Ávila Vera: researcher and machine-learning engineer working on crime, institutions and fair algorithms in Latin America and beyond. University of Chicago.">
+  <meta property="og:title" content="Daniel Ávila Vera">
+  <meta property="og:description" content="Researcher and ML engineer at the intersection of political economy and AI.">
+  <meta property="og:image" content="assets/img/projects/inquisition-map.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Daniel Ávila Vera<span>.</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#writing">Writing</a></li>
+      <li><a href="#path">Path</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Researcher · ML Engineer · Chicago</p>
+      <h1>Computation for the <em>hard</em> questions of political economy.</h1>
+      <p class="tagline">I study crime, institutions and the state in Latin America and beyond, and I build the AI tools that make messy archives answerable.</p>
+      <p class="bio">
+        I'm an MA candidate in Public Policy (Certificate in Research Methods) at the University of Chicago's
+        Harris School, where I work as a research assistant for Christopher Blattman and James Robinson and as a
+        data scientist at the Mansueto Institute. Before Chicago I spent three years as a machine-learning engineer
+        at Factored (AI Fund), building retrieval systems, recommenders and production ML. I was trained in
+        physics, philosophy and sociology at Universidad de los Andes, which is why I tend to ask both
+        <em>how do we measure this?</em> and <em>what are we actually measuring?</em>
+      </p>
+      <p class="now">Now: early-warning models for school dropout in Medellín, transcribing Colombia's peace-process hearings, and mapping the Inquisition's informant networks.</p>
+      <div class="links">
+        <a class="btn primary" href="#work">See the work</a>
+        <!-- <a class="btn" href="assets/cv/DanielAvila_CV.pdf">CV (PDF)</a> -->
+
+        <a class="btn" href="https://github.com/davera-017">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/avila-vera/">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- PHOTO: drop a portrait at assets/img/profile.jpg and replace the .placeholder div with:
+         <img src="assets/img/profile.jpg" alt="Portrait of Daniel Ávila Vera"> -->
+    <figure class="portrait">
+      <div class="placeholder" aria-label="Photo coming soon">
+        <b>DÁV</b>
+        <small>Photo coming soon</small>
+      </div>
+      <figcaption>Chicago, IL</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="themes">
+  <div class="wrap">
+    <div class="theme"><span class="num">01</span><h3>Crime &amp; governance</h3><p>How armed and criminal groups organize, rule, and recruit.</p></div>
+    <div class="theme"><span class="num">02</span><h3>History &amp; institutions</h3><p>Colonial archives and the long shadow they cast on trust today.</p></div>
+    <div class="theme"><span class="num">03</span><h3>Fair algorithms</h3><p>Prediction for public policy where equity is part of the objective.</p></div>
+    <div class="theme"><span class="num">04</span><h3>AI for research</h3><p>RAG, transcription and LLM coding, with their failure modes measured.</p></div>
+  </div>
+</div>
+
+<main>
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+          <p>Research projects and the pipelines behind them, at the University of Chicago and before.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="research" aria-pressed="false">Research</button>
+          <button data-filter="ml" aria-pressed="false">ML systems</button>
+          <button data-filter="writing" aria-pressed="false">Writing</button>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <!-- Denunciation Networks -->
+        <article class="card wide reveal" data-kind="research">
+          <div class="thumb contain"><img src="assets/img/projects/inquisition-map.jpg" alt="Map of Inquisition cases by modern municipality in Mexico, with the Camino Real de Tierra Adentro" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Political economy</span><span>Working paper · 2026</span><span>with S. Acharya</span></div>
+            <h3>Denunciation Networks: The Inquisition in Colonial Mexico and Contemporary Trust</h3>
+            <p>Did the Mexican Inquisition (1571–1820) leave behind a low-trust equilibrium? The argument is that the
+              <em>structure</em> of denunciations (who informed on whom, inside which parishes) matters more than how many trials there were.
+              I'm turning the Archivo General de la Nación's Inquisition volumes into denouncer–denounced networks with
+              vision-language models and NER, then linking parish-decade networks to modern trust (LAPOP), ejidos and violence.
+              Identification uses delays in appointing local comisarios and early Dominican convents. Indigenous people's legal
+              exemption from the Inquisition gives a built-in falsification test.</p>
+            <div class="stats"><span class="stat">2,820 indexed cases</span><span class="stat">1,553 archive volumes</span><span class="stat">VLM + NER</span></div>
+          </div>
+        </article>
+
+        <!-- Dropout -->
+        <article class="card reveal" data-kind="research ml">
+          <div class="thumb contain"><img src="assets/img/projects/dropout-comunas.png" alt="Choropleths of sample size and dropout rate by comuna in Medellín" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Blattman Lab</span><span>2025–26</span></div>
+            <h3>Who leaves school? An early-warning model for Medellín</h3>
+            <p>Predicting dropout among 23,000+ boys in Medellín's public schools from SIMAT administrative records,
+              to target a non-punitive support program. Because capacity is fixed, I score models on recall at a budget
+              rather than accuracy, comparing lasso, random forest, LightGBM and XGBoost under repeated cross-validation.</p>
+            <div class="stats"><span class="stat">AUC 0.79</span><span class="stat">50% of dropouts in top 20%</span><span class="stat">2.5× random</span></div>
+          </div>
+        </article>
+
+        <!-- RAG -->
+        <article class="card reveal" data-kind="ml research">
+          <div class="thumb"><img src="assets/img/projects/rag-pipeline.svg" alt="Diagram of the retrieval-augmented generation pipeline over interview transcripts" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Blattman Lab</span><span>RAG · 2026</span></div>
+            <h3>Asking questions of criminal governance</h3>
+            <p>A retrieval-augmented system over fieldwork interviews from Medellín and court records and interviews from Chicago
+              on how criminal groups organize and govern. Researchers ask in English or Spanish and get answers built only from
+              the transcripts (synthesis, patterns, tensions), with every claim cited. Served through Streamlit, MCP tools and an API.</p>
+            <div class="stats"><span class="stat">414 interviews</span><span class="stat">1.28M words</span><span class="stat">EN ⇄ ES</span></div>
+          </div>
+        </article>
+
+        <!-- Justicia y Paz -->
+        <article class="card reveal" data-kind="research ml">
+          <div class="thumb"><img src="assets/img/projects/jyp-diarization.png" alt="Illustration: hearing audio waveform above speaker-role timeline for judge, prosecutor, defense and witness" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Robinson Lab</span><span>Colombia · 2025–26</span></div>
+            <h3>Justicia y Paz: transcribing a peace process</h3>
+            <p>Scraping and systematizing the archive of Colombia's Justicia y Paz process, plus a pipeline that transcribes
+              judicial hearings (Whisper large-v3, alignment, diarization) and labels who is speaking: judge, prosecutor, defense or witness.
+              On top of it, an LLM pipeline reads 6,400+ documents to trace whether AUC paramilitary commanders came from peasant backgrounds.</p>
+            <div class="stats"><span class="stat">6,428 documents</span><span class="stat">165 commanders</span></div>
+            <div class="more"><a href="https://github.com/davera-017/paracos">Transcription</a><a href="https://github.com/davera-017/analysis-commandantes">Commanders</a></div>
+          </div>
+        </article>
+
+        <!-- Nigeria -->
+        <article class="card reveal" data-kind="ml research">
+          <div class="thumb"><img src="assets/img/projects/nigeria-waveform.png" alt="Illustration: audio waveform with detected speech segments highlighted" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Robinson Lab</span><span>Nigeria · 2026</span></div>
+            <h3>Listening to an Igbo ethnographic archive</h3>
+            <p>Speech recognition for the IAS-UNN Salvage Ethnography Project: digitized cassettes of Igbo cosmology, folktales,
+              proverbs, medicine and masquerades. The pipeline cleans audio, drops noise-only tapes, runs voice-activity detection
+              tuned for Igbo and chunks the audio for Igbo ASR models.</p>
+            <div class="stats"><span class="stat">3,966 tapes</span><span class="stat">~2,900 hours</span><span class="stat">19 collections</span></div>
+            <div class="more"><a href="https://github.com/davera-017/igbo-project">Code</a></div>
+          </div>
+        </article>
+
+        <!-- Property tax -->
+        <article class="card wide reveal" data-kind="research ml">
+          <div class="thumb contain"><img src="assets/img/projects/cook-sales-map.jpg" alt="Hex-binned map of 907,620 Cook County home sales, 2005–2025" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Mansueto Institute</span><span>Working paper · 2026</span><span>with C. Berry &amp; E. Smith</span></div>
+            <h3>Mechanical Fairness in Property Tax Assessment</h3>
+            <p>Property-tax rolls are often regressive: cheap homes get over-assessed, expensive ones under-assessed. Benchmarking
+              ML models against the Cook County Assessor, I derive an exact identity and an accuracy–equity frontier that separate
+              genuine valuation gains from mechanically <em>stretching</em> the roll. The 2021 reform turns out to be mostly stretch.
+              In Tulsa, with the county government, I built an assessment model tuned with Optuna to improve accuracy and vertical
+              equity at the same time.</p>
+            <div class="stats"><span class="stat">907K sales, 2005–2025</span><span class="stat">Tulsa: +15% accuracy</span><span class="stat">−42% regressivity</span></div>
+            <div class="more"><a href="https://github.com/davera-017/ccao-model-assesment">Cook County</a><a href="https://github.com/mansueto-institute/tulsa_assessment_model">Tulsa</a></div>
+          </div>
+        </article>
+
+        <!-- Boston -->
+        <article class="card reveal" data-kind="ml">
+          <div class="thumb contain"><img src="assets/img/projects/boston-sample.jpg" alt="Map of Boston with prioritized traffic cameras selected for sampling" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">DSSG Fellowship</span><span>Summer 2026</span></div>
+            <h3>Traffic safety from cameras Boston already has</h3>
+            <p>With the City of Boston: a pipeline that turns low-quality intersection cameras into pedestrian and vehicle
+              counts (YOLO detection, ByteTrack tracking, scene segmentation) and a crash-, school- and signal-based index for deciding
+              which cameras to study first, plus a semantic video model for natural-language queries.</p>
+            <div class="stats"><span class="stat">&lt;9% count error</span><span class="stat">42K crashes indexed</span></div>
+            <div class="more"><a href="https://github.com/dssg/boston_traffic">Code</a></div>
+          </div>
+        </article>
+
+        <!-- Bible -->
+        <article class="card reveal" data-kind="writing ml">
+          <div class="thumb contain"><img src="assets/img/projects/bible-map.jpg" alt="Embedding map of the 1,189 chapters of the Bible with tax-related chapters circled" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Essay</span><span>Blattman's research blog · 2026</span></div>
+            <h3>Eighteen Ways of Reading the Bible</h3>
+            <p>A field test of AI qualitative tagging. Coding all 1,189 chapters with 3 models × 3 prompt styles × 2 languages
+              gives 18 readings of the same text. They agree on the sign of the effect (talk of taxes drops at the Nativity) but its size
+              ranges from 0.1 to 2.3 SD, and the choice of model explains more than half of that spread.</p>
+            <div class="stats"><span class="stat">18 codings</span><span class="stat">1,189 chapters</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="writing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Writing</p>
+          <h2>Papers, essays &amp; chronicles</h2>
+        </div>
+      </div>
+      <ul class="pubs reveal">
+        <li><span class="yr">2026</span><span class="t">Denunciation Networks: The Inquisition in Colonial Mexico and Contemporary Trust<span class="v">with S. Acharya · work in progress</span></span><span class="kind">Paper</span></li>
+        <li><span class="yr">2026</span><span class="t">Mechanical Fairness in Property Tax Assessment: Evidence from Model Benchmarking and an Algorithmic Reform in Cook County<span class="v">with C. Berry and E. Smith · Mansueto Institute · work in progress</span></span><span class="kind">Paper</span></li>
+        <li><span class="yr">2026</span><span class="t">Motivating Traffic Safety Policy Change by Extracting Multimodal Mobility Data from Existing Low-Quality Intersection Cameras<span class="v">Maynard, Ávila, Ghani, et al. · work in progress</span></span><span class="kind">Paper</span></li>
+        <li><span class="yr">2026</span><span class="t">Eighteen Ways of Reading the Bible: A Field Test of AI Qualitative Tagging<span class="v">Chris Blattman's research blog</span></span><span class="kind">Essay</span></li>
+        <li><span class="yr">2025</span><span class="t"><a href="https://cerosetenta.uniandes.edu.co/sone-que-le-afeitaba-el-bigote-a-maduro/">“Soñé que le afeitaba el bigote a Maduro”</a><span class="v">Cerosetenta, Universidad de los Andes</span></span><span class="kind">Chronicle</span></li>
+        <li><span class="yr">2022</span><span class="t">How to approach problematic information online?<span class="v">with P. Espinoza · National Endowment for Democracy</span></span><span class="kind">Report</span></li>
+        <li><span class="yr">2020</span><span class="t">Introduction to Monte Carlo methods for micro-magnetic simulations<span class="v">with N. Vergara · Ediciones Uniandes</span></span><span class="kind">Book</span></li>
+        <li><span class="yr">2020</span><span class="t">Revista La Cicuta: antología de textos y artículos 2013–19<span class="v">Garlati, Ávila, et al.</span></span><span class="kind">Anthology</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="path">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Path</p>
+          <h2>Where I've been</h2>
+        </div>
+      </div>
+      <div class="path reveal">
+        <div>
+          <h3>Research &amp; work</h3>
+          <ol>
+            <li><b>University of Chicago, Harris</b><span class="role">RA to Christopher Blattman</span><span class="when">2025 –</span></li>
+            <li><b>University of Chicago, Harris</b><span class="role">RA to James Robinson</span><span class="when">2025 –</span></li>
+            <li><b>Mansueto Institute for Urban Innovation</b><span class="role">Data Science Research Assistant</span><span class="when">2025 –</span></li>
+            <li><b>Data Science for Social Good</b><span class="role">Fellow Data Scientist</span><span class="when">2026</span></li>
+            <li><b>Factored (AI Fund)</b><span class="role">Machine Learning Engineer: RAG, recommenders, RL, MLOps</span><span class="when">2022 – 25</span></li>
+            <li><b>Linterna Verde</b><span class="role">Data Scientist: NLP on public opinion</span><span class="when">2021 – 22</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ol>
+            <li><b>University of Chicago</b><span class="role">MA Public Policy, Certificate in Research Methods</span><span class="when">2027</span></li>
+            <li><b>Universidad de los Andes</b><span class="role">MSc Sociology</span><span class="when">2022</span></li>
+            <li><b>Universidad de los Andes</b><span class="role">BSc Physics, honorary thesis</span><span class="when">2022</span></li>
+            <li><b>Universidad de los Andes</b><span class="role">BA Philosophy</span><span class="when">2022</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Working on crime, institutions or AI for research? Let's talk.</h2>
+    <div class="links">
+      <a class="btn primary" href="mailto:davera.017@gmail.com">davera.017@gmail.com</a>
+      <a class="btn" href="https://github.com/davera-017">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/avila-vera/">LinkedIn</a>
+    </div>
+    <div class="fine"><span>© <span id="year"></span> Daniel Ávila Vera</span><span>Hand-built HTML &amp; CSS · hosted on GitHub Pages</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
