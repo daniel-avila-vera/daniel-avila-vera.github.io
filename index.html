@@ -120,9 +120,40 @@
           </div>
         </article>
 
+        <!-- Nigeria intelligence reports -->
+        <article class="card wide reveal" data-kind="research ml">
+          <div class="thumb contain"><img src="assets/img/projects/nigeria-villages.png" alt="Map of villages described in colonial intelligence reports in southern Nigeria, colored by language group" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Robinson Lab</span><span>Nigeria · 2026</span></div>
+            <h3>Precolonial institutions in the Nigerian intelligence reports</h3>
+            <p>After the 1929 Women's War, British officers wrote hundreds of "intelligence reports" describing how each community in
+              southern Nigeria was actually governed. We built a database of 493 documents (29,000 archive pages from Enugu, Ibadan and
+              elsewhere) and coded them with a panel of five AI coders, validated against hand coding by students
+              (village recall 0.91, locations within a median 0.6 km). The result maps who chose heads, who answered to whom, and where
+              small kingdoms reached. Early, exploratory patterns: how heads are chosen follows language group, and being inside a
+              kingdom explains centralization far better than distance to Benin.</p>
+            <div class="stats"><span class="stat">402 reports, 1929–39</span><span class="stat">5,605 villages</span><span class="stat">717 self-governing units</span></div>
+            <div class="more"><a href="#nigeria-map">Explore the interactive map</a></div>
+          </div>
+        </article>
+
+        <!-- Igbo audio -->
+        <article class="card reveal" data-kind="ml research">
+          <div class="thumb contain"><img src="assets/img/projects/nigeria-collections.png" alt="Sketch bar chart of hours of Igbo audio by collection" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Robinson Lab</span><span>Nigeria · 2026</span></div>
+            <h3>Listening to an Igbo ethnographic archive</h3>
+            <p>Speech recognition for the IAS-UNN Salvage Ethnography Project: digitized cassettes of Igbo cosmology, folktales,
+              proverbs, medicine and masquerades. The pipeline cleans audio, drops noise-only tapes, runs voice-activity detection
+              tuned for Igbo and chunks the audio for Igbo ASR models.</p>
+            <div class="stats"><span class="stat">3,966 tapes</span><span class="stat">~2,900 hours</span><span class="stat">19 collections</span></div>
+            <div class="more"><a href="https://github.com/davera-017/igbo-project">Code</a></div>
+          </div>
+        </article>
+
         <!-- RAG -->
         <article class="card reveal" data-kind="ml research">
-          <div class="thumb"><img src="assets/img/projects/rag-pipeline.svg" alt="Diagram of the retrieval-augmented generation pipeline over interview transcripts" loading="lazy"></div>
+          <div class="thumb contain"><img src="assets/img/projects/rag-sketch.png" alt="Hand-drawn diagram of the retrieval pipeline: index interviews once, then translate, retrieve and answer with citations" loading="lazy"></div>
           <div class="body">
             <div class="meta"><span class="tag">Blattman Lab</span><span>RAG · 2026</span></div>
             <h3>Asking questions of criminal governance</h3>
@@ -135,7 +166,7 @@
 
         <!-- Justicia y Paz -->
         <article class="card reveal" data-kind="research ml">
-          <div class="thumb"><img src="assets/img/projects/jyp-diarization.png" alt="Illustration: hearing audio waveform above speaker-role timeline for judge, prosecutor, defense and witness" loading="lazy"></div>
+          <div class="thumb contain"><img src="assets/img/projects/jyp-commanders.png" alt="Sketch charts: documents read by source, and AUC commanders classified by campesino background" loading="lazy"></div>
           <div class="body">
             <div class="meta"><span class="tag">Robinson Lab</span><span>Colombia · 2025–26</span></div>
             <h3>Justicia y Paz: transcribing a peace process</h3>
@@ -144,36 +175,6 @@
               On top of it, an LLM pipeline reads 6,400+ documents to trace whether AUC paramilitary commanders came from peasant backgrounds.</p>
             <div class="stats"><span class="stat">6,428 documents</span><span class="stat">165 commanders</span></div>
             <div class="more"><a href="https://github.com/davera-017/paracos">Transcription</a><a href="https://github.com/davera-017/analysis-commandantes">Commanders</a></div>
-          </div>
-        </article>
-
-        <!-- Nigeria -->
-        <article class="card reveal" data-kind="ml research">
-          <div class="thumb"><img src="assets/img/projects/nigeria-waveform.png" alt="Illustration: audio waveform with detected speech segments highlighted" loading="lazy"></div>
-          <div class="body">
-            <div class="meta"><span class="tag">Robinson Lab</span><span>Nigeria · 2026</span></div>
-            <h3>Listening to an Igbo ethnographic archive</h3>
-            <p>Speech recognition for the IAS-UNN Salvage Ethnography Project: digitized cassettes of Igbo cosmology, folktales,
-              proverbs, medicine and masquerades. The pipeline cleans audio, drops noise-only tapes, runs voice-activity detection
-              tuned for Igbo and chunks the audio for Igbo ASR models.</p>
-            <div class="stats"><span class="stat">3,966 tapes</span><span class="stat">~2,900 hours</span><span class="stat">19 collections</span></div>
-            <div class="more"><a href="https://github.com/davera-017/igbo-project">Code</a></div>
-          </div>
-        </article>
-
-        <!-- Property tax -->
-        <article class="card wide reveal" data-kind="research ml">
-          <div class="thumb contain"><img src="assets/img/projects/cook-sales-map.jpg" alt="Hex-binned map of 907,620 Cook County home sales, 2005–2025" loading="lazy"></div>
-          <div class="body">
-            <div class="meta"><span class="tag">Mansueto Institute</span><span>Working paper · 2026</span><span>with C. Berry &amp; E. Smith</span></div>
-            <h3>Mechanical Fairness in Property Tax Assessment</h3>
-            <p>Property-tax rolls are often regressive: cheap homes get over-assessed, expensive ones under-assessed. Benchmarking
-              ML models against the Cook County Assessor, I derive an exact identity and an accuracy–equity frontier that separate
-              genuine valuation gains from mechanically <em>stretching</em> the roll. The 2021 reform turns out to be mostly stretch.
-              In Tulsa, with the county government, I built an assessment model tuned with Optuna to improve accuracy and vertical
-              equity at the same time.</p>
-            <div class="stats"><span class="stat">907K sales, 2005–2025</span><span class="stat">Tulsa: +15% accuracy</span><span class="stat">−42% regressivity</span></div>
-            <div class="more"><a href="https://github.com/davera-017/ccao-model-assesment">Cook County</a><a href="https://github.com/mansueto-institute/tulsa_assessment_model">Tulsa</a></div>
           </div>
         </article>
 
@@ -191,6 +192,22 @@
           </div>
         </article>
 
+        <!-- Property tax -->
+        <article class="card wide reveal" data-kind="research ml">
+          <div class="thumb contain"><img src="assets/img/projects/cook-stretch.png" alt="Stretching explained: a stretch rotates assessments around the median, and each stretch moves a county along its error–regressivity curve" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">Mansueto Institute</span><span>Working paper · 2026</span><span>with C. Berry &amp; E. Smith</span></div>
+            <h3>Mechanical Fairness in Property Tax Assessment</h3>
+            <p>Property-tax rolls are often regressive: cheap homes get over-assessed, expensive ones under-assessed. Benchmarking
+              ML models against the Cook County Assessor, I derive an exact identity and an accuracy–equity frontier that separate
+              genuine valuation gains from mechanically <em>stretching</em> the roll. The 2021 reform turns out to be mostly stretch.
+              In Tulsa, with the county government, I built an assessment model tuned with Optuna to improve accuracy and vertical
+              equity at the same time.</p>
+            <div class="stats"><span class="stat">907K sales, 2005–2025</span><span class="stat">Tulsa: +15% accuracy</span><span class="stat">−42% regressivity</span></div>
+            <div class="more"><a href="https://github.com/davera-017/ccao-model-assesment">Cook County</a><a href="https://github.com/mansueto-institute/tulsa_assessment_model">Tulsa</a></div>
+          </div>
+        </article>
+
         <!-- Bible -->
         <article class="card reveal" data-kind="writing ml">
           <div class="thumb contain"><img src="assets/img/projects/bible-map.jpg" alt="Embedding map of the 1,189 chapters of the Bible with tax-related chapters circled" loading="lazy"></div>
@@ -204,6 +221,16 @@
           </div>
         </article>
 
+      </div>
+
+      <div class="feature reveal" id="nigeria-map">
+        <div class="feature-head">
+          <p class="eyebrow">Interactive</p>
+          <h3>Precolonial institutions in southern Nigeria, unit by unit</h3>
+          <p>Each point is a self-governing unit described in a colonial intelligence report. Color the map by institution (how heads were chosen, how much power they had, who they answered to) and filter by region to see how governance changed across the south.</p>
+        </div>
+        <iframe src="maps/nigeria-institutions.html" title="Interactive map of precolonial institutions in the Nigerian intelligence reports" loading="lazy"></iframe>
+        <p class="feature-foot"><a href="maps/nigeria-institutions.html" target="_blank" rel="noopener">Open the map full screen</a></p>
       </div>
     </div>
   </section>

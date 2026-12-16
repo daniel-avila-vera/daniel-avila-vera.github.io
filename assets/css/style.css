@@ -186,6 +186,26 @@ section.block { padding: 96px 0 24px; }
 .card .more a { text-decoration: none; }
 .card .more a::after { content: " →"; }
 
+/* ---------- Interactive feature (embedded map) ---------- */
+.feature {
+  margin-top: 40px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.feature-head { padding: 26px 28px 18px; }
+.feature-head h3 { font: 500 26px/1.2 var(--serif); letter-spacing: -.01em; margin: 0 0 6px; }
+.feature-head p:last-child { color: var(--ink-2); font-size: 15px; margin: 0; max-width: 72ch; }
+.feature iframe { display: block; width: 100%; height: min(78vh, 760px); border: 0; border-block: 1px solid var(--rule); background: #f4f3ef; }
+.feature-foot { margin: 0; padding: 14px 28px; font-size: 14px; font-weight: 500; }
+.feature-foot a { text-decoration: none; }
+.feature-foot a::after { content: " ↗"; }
+@media (max-width: 760px) {
+  .feature iframe { height: 70vh; }
+}
+
 /* ---------- Writing ---------- */
 .pubs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .pubs li { display: grid; grid-template-columns: 80px 1fr auto; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
