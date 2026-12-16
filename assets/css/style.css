@@ -57,11 +57,12 @@ h2 { font-size: 23px; font-weight: 600; margin: 0 0 6px; padding-top: 28px; bord
 /* Projects: small image on the left, text on the right */
 .project { display: grid; grid-template-columns: 170px 1fr; gap: 22px; margin: 30px 0; }
 .thumb { display: block; align-self: start; margin-top: 5px; }
-.thumb img {
+.thumb img, .thumb video {
   display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain;
   background: var(--thumb-bg); border: 1px solid var(--line); border-radius: 3px; padding: 4px;
 }
-.thumb:hover img { border-color: var(--muted); }
+.thumb video { object-fit: cover; padding: 0; }
+.thumb:hover img, .thumb:hover video { border-color: var(--muted); }
 .project h3 { font-size: 19px; font-weight: 600; line-height: 1.35; margin: 0; }
 .project p { margin: 6px 0 0; }
 .who { color: var(--muted); font-size: 16px; font-style: italic; }
@@ -85,7 +86,13 @@ details iframe {
 .list li { margin-bottom: 14px; }
 .meta { color: var(--muted); font-style: italic; }
 
-footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+/* Experience and education */
+.cv { list-style: none; padding: 0; margin: 14px 0 0; }
+.cv li { display: flex; justify-content: space-between; gap: 24px; padding: 7px 0; }
+.cv b { font-weight: 600; }
+.cv .when { color: var(--muted); white-space: nowrap; }
+
+footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
 
 @media (max-width: 620px) {
   body { padding-top: 36px; font-size: 17px; }
@@ -93,5 +100,6 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   .photo { width: 88px; height: 88px; }
   .project { grid-template-columns: 1fr; gap: 10px; }
   .thumb { max-width: 320px; }
+  .cv li { flex-direction: column; gap: 0; }
   details iframe { height: 70vh; }
 }
