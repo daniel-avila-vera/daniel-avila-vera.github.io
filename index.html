@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
-  <script src="assets/js/main.js?v=5" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <script src="assets/js/main.js?v=8" defer></script>
 </head>
 <body>
 
@@ -42,17 +42,24 @@
   <section id="about">
     <h2>About</h2>
     <p>
-      I spent three years building machine learning systems as an engineer at Factored, and then went back to what got me
-      started: the social sciences. I am now finishing an MA in Public Policy at the University of Chicago, where I work as a
-      research assistant with <a href="https://chrisblattman.com/">Christopher Blattman</a> on crime and violence in Colombia
-      and Chicago, with <a href="https://harris.uchicago.edu/directory/james-robinson">James Robinson</a> on colonial archives
-      from Nigeria and Colombia's Justicia y Paz process, and at the <a href="https://miurban.uchicago.edu/">Mansueto
-      Institute</a> on property tax assessment. Before all this I studied Physics, Philosophy and Sociology at Universidad de
-      los Andes.
+      I spent three years building machine learning systems (Factored), mostly recommender systems and reinforcement
+      learning. Recently the social sciences caught me again, and I came back to them through quantitative and computational
+      social science. These days I am especially interested in alignment as an institutional question: who gets to define what
+      an aligned AI system is, and how policy can regulate it.
     </p>
     <p>
-      Most of my work mixes applied econometrics with machine learning for text, audio and archives. In my free time I watch
-      and play football, read stories of Baroque nuns, and produce <a href="#film">films</a>.
+      I am now finishing an MA in Public Policy at the University of Chicago, where I work as a research assistant with
+      <a href="https://chrisblattman.com/">Christopher Blattman</a> on crime and violence in Colombia and Chicago, with
+      <a href="https://harris.uchicago.edu/directory/james-robinson">James Robinson</a> on colonial archives from Nigeria and
+      Colombia's Justicia y Paz process, and at the <a href="https://miurban.uchicago.edu/">Mansueto Institute</a> on property
+      tax assessment.
+    </p>
+    <p>
+      Before all this I studied Physics, Philosophy and Sociology at Universidad de los Andes. Most of my work mixes applied
+      econometrics with machine learning for text, audio and archives.
+    </p>
+    <p>
+      In my free time I watch and play football, read stories of Baroque nuns, and produce <a href="#film">films</a>.
     </p>
   </section>
 
@@ -61,7 +68,7 @@
       <h2>Research</h2>
       <div class="controls" hidden>
         <button class="prev" type="button" aria-label="Previous">&larr;</button>
-        <span class="dots" aria-hidden="true"></span>
+        <span class="count"></span>
         <button class="next" type="button" aria-label="Next">&rarr;</button>
       </div>
     </div>
@@ -123,6 +130,23 @@
             </p>
           </div>
         </article>
+
+
+        <article class="project">
+          <a class="thumb" href="assets/img/projects/crimgov-maps.png" target="_blank" rel="noopener"><img src="assets/img/projects/crimgov-maps-card.png" alt="Exposure of Mexican municipalities to U.S. 287(g) task force agreements" loading="lazy"></a>
+          <div>
+            <h3>U.S. Immigration Enforcement and the Lower Level of Organized Crime in Mexico</h3>
+            <p class="who">Paper for the PhD seminar Criminal Conflict and Criminal Governance, University of Chicago, 2026.</p>
+            <p>
+              Does the local supply of young recruits explain where small, unnamed criminal groups grew during Mexico's war on
+              drugs? Between 2007 and 2013 six U.S. states let their police check immigration status, which made migrating riskier
+              for municipalities whose migrants lived there. Across about 860 municipalities, one standard deviation of exposure
+              raises the probability of recording a criminal group by 6.4 points, almost entirely among unidentified groups, with
+              no change for named cartels.
+            </p>
+            <p class="small"><a href="files/immigration-enforcement-organized-crime-mexico.pdf" target="_blank" rel="noopener">Paper (PDF) ↗</a></p>
+          </div>
+        </article>
     </div>
   </section>
 
@@ -131,7 +155,7 @@
       <h2>Projects</h2>
       <div class="controls" hidden>
         <button class="prev" type="button" aria-label="Previous">&larr;</button>
-        <span class="dots" aria-hidden="true"></span>
+        <span class="count"></span>
         <button class="next" type="button" aria-label="Next">&rarr;</button>
       </div>
     </div>
@@ -164,22 +188,6 @@
               pipelines give three different answers on whether tax talk rises after the Nativity.
             </p>
             <p class="small"><a href="files/eighteen-ways-of-reading-the-bible.pdf" target="_blank" rel="noopener">Article (PDF) ↗</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <a class="thumb" href="assets/img/projects/crimgov-maps.png" target="_blank" rel="noopener"><img src="assets/img/projects/crimgov-maps-card.png" alt="Exposure of Mexican municipalities to U.S. 287(g) task force agreements" loading="lazy"></a>
-          <div>
-            <h3>U.S. Immigration Enforcement and the Lower Level of Organized Crime in Mexico</h3>
-            <p class="who">Paper for the PhD seminar Criminal Conflict and Criminal Governance, University of Chicago, 2026.</p>
-            <p>
-              Does the local supply of young recruits explain where small, unnamed criminal groups grew during Mexico's war on
-              drugs? Between 2007 and 2013 six U.S. states let their police check immigration status, which made migrating riskier
-              for municipalities whose migrants lived there. Across about 860 municipalities, one standard deviation of exposure
-              raises the probability of recording a criminal group by 6.4 points, almost entirely among unidentified groups, with
-              no change for named cartels.
-            </p>
-            <p class="small"><a href="files/immigration-enforcement-organized-crime-mexico.pdf" target="_blank" rel="noopener">Paper (PDF) ↗</a></p>
           </div>
         </article>
 
@@ -231,7 +239,7 @@
       <h2>Film</h2>
       <div class="controls" hidden>
         <button class="prev" type="button" aria-label="Previous">&larr;</button>
-        <span class="dots" aria-hidden="true"></span>
+        <span class="count"></span>
         <button class="next" type="button" aria-label="Next">&rarr;</button>
       </div>
     </div>

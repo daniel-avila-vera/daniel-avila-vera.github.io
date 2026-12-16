@@ -1,5 +1,5 @@
 (() => {
-// Carousels: arrows and one dot per card (filled = on screen); hidden when every card fits.
+// Carousels: arrows and a "1–3 / 5" counter; hidden when every card fits.
 document.querySelectorAll("section").forEach((section) => {
   const track = section.querySelector(".carousel");
   const controls = section.querySelector(".controls");
@@ -8,7 +8,7 @@ document.querySelectorAll("section").forEach((section) => {
   const cards = [...track.querySelectorAll(".project")];
   const prev = controls.querySelector(".prev");
   const next = controls.querySelector(".next");
-  const dots = cards.map(() => controls.querySelector(".dots").appendChild(document.createElement("i")));
+  const count = controls.querySelector(".count");
   controls.hidden = false;
 
   const current = () => {
@@ -30,10 +30,10 @@ document.querySelectorAll("section").forEach((section) => {
 
   const update = () => {
     const i = current(), v = visible(), end = atEnd();
-    const first = end ? cards.length - v + 1 : i + 1;
+    const first = Math.max(1, end ? cards.length - v + 1 : i + 1);
     const last = Math.min(cards.length, first + v - 1);
     controls.hidden = v >= cards.length;
-    dots.forEach((d, j) => d.classList.toggle("on", j >= first - 1 && j < last));
+    count.textContent = first === last ? `${first} / ${cards.length}` : `${first}–${last} / ${cards.length}`;
     prev.disabled = track.scrollLeft <= 4;
     next.disabled = end;
   };
