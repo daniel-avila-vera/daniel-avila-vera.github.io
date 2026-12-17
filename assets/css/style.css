@@ -36,7 +36,7 @@ a:hover { color: var(--red); }
   background-image:
     linear-gradient(rgba(0, 88, 221, .07) 1px, transparent 1px),
     linear-gradient(90deg, rgba(0, 88, 221, .07) 1px, transparent 1px);
-  background-size: 22px 22px;
+  background-size: 36px 36px;
   border-right: 1px solid var(--line);
   overflow-y: auto;
 }
