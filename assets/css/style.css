@@ -67,7 +67,7 @@ a:hover { color: var(--red); }
 .sidebar nav a.active { color: var(--blue); font-weight: 700; }
 .sidebar nav a.active::before { background: var(--red); transform: scale(1.4); }
 
-.links { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.links { margin: auto 0 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 
 /* ---------- Main column ---------- */
 main {
@@ -139,7 +139,7 @@ h2::before { content: "§ "; color: var(--red); font-weight: 400; }
 .cv b { font-weight: 700; }
 .cv .when { color: var(--red); white-space: nowrap; }
 
-footer { padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); }
+footer { display: none; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) {
   html, .carousel { scroll-behavior: auto; }
@@ -162,6 +162,7 @@ footer { padding-top: 18px; border-top: 1px solid var(--line); color: var(--mute
   .photo { width: 40px; height: 40px; border-width: 2px; }
   .name { font-size: 16px; }
   .sub, .links { display: none; }
+  footer { display: block; }
   .sidebar nav { flex-direction: row; gap: 2px 14px; margin: 0; overflow-x: auto; max-width: 100%; }
   .sidebar nav a { padding: 4px 0; white-space: nowrap; }
   .sidebar nav a::before { display: none; }
